@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The Urban Escape — A premium boutique homestay in Guwahati, Assam. Experience authentic Assamese hospitality with modern comforts. Book directly for best rates starting ₹1,575/night.">
+  <meta name="keywords" content="homestay Guwahati, boutique stay Guwahati, Urban Escape, hotel Guwahati, Assam homestay, accommodation near Apollo Hospital Guwahati">
+  <title>The Urban Escape | Boutique Homestay in Guwahati, Assam</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- AOS Animations -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+
+  <!-- Swiper Slider -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+  <!-- Flatpickr Date Picker -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ══════════════ HEADER ══════════════ -->
+  <header id="header">
+    <nav class="nav-container">
+      <a href="#home" class="logo">
+        <span class="logo-diamond">✦</span>
+        <div class="logo-text">
+          <span class="logo-name">The Urban Escape</span>
+          <span class="logo-sub">Guwahati, Assam</span>
+        </div>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#rooms" class="nav-link">Rooms</a></li>
+        <li><a href="#amenities" class="nav-link">Amenities</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-right">
+        <a href="#contact" class="btn-book-now">
+          <i class="fas fa-calendar-check"></i> Book Now
+        </a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ══════════════ HERO ══════════════ -->
+  <section id="home" class="hero">
+    <div class="hero-bg">
+      <img src="outdoor.jpg" alt="The Urban Escape outdoor garden at night" class="hero-img" id="heroImg">
+    </div>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow" data-aos="fade-up" data-aos-delay="100">
+        <span class="eyebrow-line"></span> Boutique Homestay · Guwahati, Assam <span class="eyebrow-line"></span>
+      </p>
+      <h1 class="hero-title" data-aos="fade-up" data-aos-delay="200">
+        Your Home<br><em>Away From Home</em>
+      </h1>
+      <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="300">
+        Where Assamese warmth meets modern luxury —<br>a peaceful retreat in the heart of Guwahati.
+      </p>
+      <div class="hero-cta" data-aos="fade-up" data-aos-delay="400">
+        <a href="#rooms" class="btn-primary">Explore Rooms</a>
+        <a href="#gallery" class="btn-ghost">View Gallery</a>
+      </div>
+    </div>
+
+    <!-- Booking Widget -->
+    <div class="booking-widget" data-aos="fade-up" data-aos-delay="500">
+      <div class="booking-field">
+        <label class="booking-label"><i class="far fa-calendar-alt"></i> Check-In</label>
+        <input type="text" id="checkin" class="booking-input" placeholder="Arrival Date" readonly>
+      </div>
+      <div class="booking-sep"></div>
+      <div class="booking-field">
+        <label class="booking-label"><i class="far fa-calendar-alt"></i> Check-Out</label>
+        <input type="text" id="checkout" class="booking-input" placeholder="Departure Date" readonly>
+      </div>
+      <div class="booking-sep"></div>
+      <div class="booking-field">
+        <label class="booking-label"><i class="fas fa-user"></i> Guests</label>
+        <select id="guests" class="booking-input">
+          <option>1 Guest</option>
+          <option>2 Guests</option>
+          <option>3 Guests</option>
+          <option>4 Guests</option>
+          <option>5+ Guests</option>
+        </select>
+      </div>
+      <div class="booking-sep"></div>
+      <div class="booking-field">
+        <label class="booking-label"><i class="fas fa-bed"></i> Room</label>
+        <select id="roomtype" class="booking-input">
+          <option>Any Room</option>
+          <option>Standard Room</option>
+          <option>Deluxe Room</option>
+          <option>Premium Suite</option>
+        </select>
+      </div>
+      <button class="btn-search" id="bookingSearchBtn">
+        <i class="fas fa-search"></i> Check Availability
+      </button>
+    </div>
+
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-bar"></div>
+    </div>
+  </section>
+
+  <!-- ══════════════ STATS BAR ══════════════ -->
+  <section class="stats-bar">
+    <div class="stats-container">
+      <div class="stat-item" data-aos="fade-up" data-aos-delay="50">
+        <span class="stat-number">3+</span>
+        <span class="stat-label">Room Types</span>
+      </div>
+      <div class="stat-sep"></div>
+      <div class="stat-item" data-aos="fade-up" data-aos-delay="100">
+        <span class="stat-number">8.0</span>
+        <span class="stat-label">Rating /10</span>
+      </div>
+      <div class="stat-sep"></div>
+      <div class="stat-item" data-aos="fade-up" data-aos-delay="150">
+        <span class="stat-number">24/7</span>
+        <span class="stat-label">Support</span>
+      </div>
+      <div class="stat-sep"></div>
+      <div class="stat-item" data-aos="fade-up" data-aos-delay="200">
+        <span class="stat-number">Free</span>
+        <span class="stat-label">WiFi & Parking</span>
+      </div>
+      <div class="stat-sep"></div>
+      <div class="stat-item" data-aos="fade-up" data-aos-delay="250">
+        <span class="stat-number">₹1,575</span>
+        <span class="stat-label">Starting/Night</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ ABOUT ══════════════ -->
+  <section id="about" class="about section-pad">
+    <div class="container">
+      <div class="about-grid">
+
+        <div class="about-visual" data-aos="fade-right" data-aos-duration="900">
+          <div class="about-img-frame">
+            <img src="room-deluxe.jpg" alt="Deluxe Room at The Urban Escape Guwahati">
+            <div class="about-img-accent"></div>
+          </div>
+          <div class="about-badge">
+            <div class="badge-stars">★★★★☆</div>
+            <div class="badge-score">8.0 / 10</div>
+            <div class="badge-label">Very Good</div>
+            <div class="badge-source">on Booking.com</div>
+          </div>
+        </div>
+
+        <div class="about-content" data-aos="fade-left" data-aos-delay="100" data-aos-duration="900">
+          <p class="eyebrow">✦ Our Story</p>
+          <h2 class="section-title">A Retreat That Feels<br>Like <em>Home</em></h2>
+          <p class="about-para">
+            Nestled in the tranquil Tetelia neighbourhood of Guwahati, The Urban Escape is more than just a place to stay — it's a sanctuary crafted for travellers who seek the warmth of home with the refinement of a boutique property.
+          </p>
+          <p class="about-para">
+            Inspired by the timeless character of traditional Assam-type architecture, our property blends heritage charm with contemporary comforts. Whether you're visiting for business, leisure, or family, every corner is designed to make you feel truly at peace.
+          </p>
+
+          <div class="about-features">
+            <div class="feature-row">
+              <div class="feature-item">
+                <i class="fas fa-check-circle"></i>
+                <span>Authentic Assam-Type Architecture</span>
+              </div>
+              <div class="feature-item">
+                <i class="fas fa-check-circle"></i>
+                <span>Modern Air-Conditioned Rooms</span>
+              </div>
+            </div>
+            <div class="feature-row">
+              <div class="feature-item">
+                <i class="fas fa-check-circle"></i>
+                <span>Lush Private Garden & Terrace</span>
+              </div>
+              <div class="feature-item">
+                <i class="fas fa-check-circle"></i>
+                <span>Recreation Lounge with Games</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-actions">
+            <a href="#rooms" class="btn-primary">View Our Rooms</a>
+            <a href="#contact" class="btn-text">Contact Us <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ ROOMS ══════════════ -->
+  <section id="rooms" class="rooms section-pad bg-dark-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <p class="eyebrow light">✦ Accommodation</p>
+        <h2 class="section-title light">Choose Your Perfect Stay</h2>
+        <p class="section-desc light">Each room is a carefully curated space designed for your comfort and privacy</p>
+      </div>
+
+      <div class="rooms-grid">
+
+        <!-- Standard Room -->
+        <div class="room-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="room-img-wrap">
+            <img src="room-standard.jpg" alt="Standard Room at The Urban Escape">
+            <div class="room-badge">Standard</div>
+            <div class="room-overlay">
+              <a href="#contact" class="btn-room-cta">Book This Room</a>
+            </div>
+          </div>
+          <div class="room-body">
+            <h3 class="room-name">Standard Room</h3>
+            <div class="room-specs">
+              <span><i class="fas fa-user"></i> 1–2 Guests</span>
+              <span><i class="fas fa-fan"></i> Ceiling Fan</span>
+              <span><i class="fas fa-tv"></i> Smart TV</span>
+            </div>
+            <p class="room-desc">A cozy, well-appointed room with all essentials — perfect for solo travellers and couples seeking value without compromise on comfort.</p>
+            <div class="room-amenity-pills">
+              <span class="pill"><i class="fas fa-wifi"></i> WiFi</span>
+              <span class="pill"><i class="fas fa-bath"></i> Private Bath</span>
+              <span class="pill"><i class="fas fa-bolt"></i> Power Backup</span>
+            </div>
+            <div class="room-footer">
+              <div class="room-price">
+                <span class="from">from</span>
+                <span class="amount">₹1,575</span>
+                <span class="per">/night</span>
+              </div>
+              <a href="#contact" class="btn-book-room">Book Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Deluxe Room -->
+        <div class="room-card featured-room" data-aos="fade-up" data-aos-delay="200">
+          <div class="room-img-wrap">
+            <img src="room-deluxe.jpg" alt="Deluxe Room at The Urban Escape">
+            <div class="room-badge gold-badge">Most Popular</div>
+            <div class="room-overlay">
+              <a href="#contact" class="btn-room-cta">Book This Room</a>
+            </div>
+          </div>
+          <div class="room-body">
+            <h3 class="room-name">Deluxe Room</h3>
+            <div class="room-specs">
+              <span><i class="fas fa-user-friends"></i> 2–3 Guests</span>
+              <span><i class="fas fa-snowflake"></i> Air Conditioned</span>
+              <span><i class="fas fa-couch"></i> Lounge Area</span>
+            </div>
+            <p class="room-desc">Spacious and elegantly appointed with false ceiling, premium bedding, and a private lounge seating area for ultimate relaxation and comfort.</p>
+            <div class="room-amenity-pills">
+              <span class="pill"><i class="fas fa-wifi"></i> WiFi</span>
+              <span class="pill"><i class="fas fa-snowflake"></i> AC</span>
+              <span class="pill"><i class="fas fa-bath"></i> Private Bath</span>
+              <span class="pill"><i class="fas fa-mug-hot"></i> Tea/Coffee</span>
+            </div>
+            <div class="room-footer">
+              <div class="room-price">
+                <span class="from">from</span>
+                <span class="amount">₹2,200</span>
+                <span class="per">/night</span>
+              </div>
+              <a href="#contact" class="btn-book-room gold-btn">Book Now</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Premium Suite -->
+        <div class="room-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="room-img-wrap">
+            <img src="room-premium.jpg" alt="Premium Suite at The Urban Escape">
+            <div class="room-badge">Premium Suite</div>
+            <div class="room-overlay">
+              <a href="#contact" class="btn-room-cta">Book This Room</a>
+            </div>
+          </div>
+          <div class="room-body">
+            <h3 class="room-name">Premium Suite</h3>
+            <div class="room-specs">
+              <span><i class="fas fa-users"></i> 2–4 Guests</span>
+              <span><i class="fas fa-snowflake"></i> Air Conditioned</span>
+              <span><i class="fas fa-expand-alt"></i> Extra Spacious</span>
+            </div>
+            <p class="room-desc">The crown jewel of The Urban Escape. Rich wooden panels, warm amber lighting, and indulgent interiors deliver an unparalleled luxury experience.</p>
+            <div class="room-amenity-pills">
+              <span class="pill"><i class="fas fa-wifi"></i> WiFi</span>
+              <span class="pill"><i class="fas fa-snowflake"></i> AC</span>
+              <span class="pill"><i class="fas fa-parking"></i> Parking</span>
+              <span class="pill"><i class="fas fa-concierge-bell"></i> Service</span>
+            </div>
+            <div class="room-footer">
+              <div class="room-price">
+                <span class="from">from</span>
+                <span class="amount">₹3,500</span>
+                <span class="per">/night</span>
+              </div>
+              <a href="#contact" class="btn-book-room">Book Now</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ AMENITIES ══════════════ -->
+  <section id="amenities" class="amenities section-pad">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <p class="eyebrow">✦ Facilities & Services</p>
+        <h2 class="section-title">Everything You Need,<br>Nothing You Don't</h2>
+        <p class="section-desc">We've thoughtfully curated every amenity so your stay is effortless</p>
+      </div>
+
+      <div class="amenities-grid">
+        <div class="amenity-card" data-aos="fade-up" data-aos-delay="50">
+          <div class="amenity-icon-wrap"><i class="fas fa-wifi"></i></div>
+          <h4>Free High-Speed WiFi</h4>
+          <p>Stay connected with complimentary high-speed internet throughout the property</p>
+        </div>
+        <div class="amenity-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="amenity-icon-wrap"><i class="fas fa-snowflake"></i></div>
+          <h4>Air Conditioning</h4>
+          <p>Individual climate control in every room for your perfect comfort year-round</p>
+        </div>
+        <div class="amenity-card" data-aos="fade-up" data-aos-delay="150">
+          <div class="amenity-icon-wrap"><i class="fas fa-car"></i></div>
+          <h4>Free Private Parking</h4>
+          <p>Secure, complimentary private parking available for all our guests on-site</p>
+        </div>
+        <div class="amenity-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="amenity-icon-wrap"><i class="fas fa-bolt"></i></div>
+          <h4>Power Backup</h4>
+          <p>24/7 generator backup ensuring uninterrupted comfort during your stay</p>
+        </div>
+        <div class="amenity-card" data-aos="fade-up" data-aos-delay="250">
+          <div class="amenity-icon-wrap"><i class="fas fa-utensils"></i></div>
+          <h4>Kitchen Access</h4>
+          <p>Fully equipped shared kitchen available for guests who prefer home cooking</p>
+        </div>
+        <div class="amenity-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="amenity-icon-wrap"><i class="fas fa-seedling"></i></div>
+          <h4>Garden & Terrace</h4>
+          <p>Lush private garden and beautifully lit terrace for evening unwinding</p>
+        </div>
+        <div class="amenity-card" data-aos="fade-up" data-aos-delay="350">
+          <div class="amenity-icon-wrap"><i class="fas fa-gamepad"></i></div>
+          <h4>Recreation Lounge</h4>
+          <p>Indoor gaming with foosball table and board games for leisure fun</p>
+        </div>
+        <div class="amenity-card" data-aos="fade-up" data-aos-delay="400">
+          <div class="amenity-icon-wrap"><i class="fas fa-tv"></i></div>
+          <h4>Smart Television</h4>
+          <p>Flat-screen smart TV with premium entertainment in every room</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ RECREATION FULLWIDTH BANNER ══════════════ -->
+  <section class="rec-banner">
+    <div class="rec-bg">
+      <img src="recreation.jpg" alt="Recreation lounge foosball at The Urban Escape">
+    </div>
+    <div class="rec-overlay-dark"></div>
+    <div class="rec-content" data-aos="fade-up">
+      <p class="eyebrow light">✦ Fun & Entertainment</p>
+      <h2 class="section-title light">More Than Just a Room</h2>
+      <p class="rec-text">
+        Kick back and enjoy our indoor recreation lounge. From foosball battles to evening garden strolls — we believe a great stay is about more than just a comfortable bed.
+      </p>
+      <a href="#gallery" class="btn-ghost">Explore the Property</a>
+    </div>
+  </section>
+
+  <!-- ══════════════ GALLERY ══════════════ -->
+  <section id="gallery" class="gallery section-pad bg-dark-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <p class="eyebrow light">✦ Photo Gallery</p>
+        <h2 class="section-title light">A Glimpse Into Your Stay</h2>
+        <p class="section-desc light">Every corner tells a story of comfort, warmth and thoughtful design</p>
+      </div>
+    </div>
+
+    <div class="gallery-masonry" data-aos="fade-up" data-aos-delay="100">
+      <div class="gal-item gal-tall" onclick="openLightbox(0)">
+        <img src="room-premium.jpg" alt="Premium Suite warm lighting">
+        <div class="gal-hover"><i class="fas fa-search-plus"></i><span>Premium Suite</span></div>
+      </div>
+      <div class="gal-col">
+        <div class="gal-item" onclick="openLightbox(1)">
+          <img src="room-deluxe.jpg" alt="Deluxe Room">
+          <div class="gal-hover"><i class="fas fa-search-plus"></i><span>Deluxe Room</span></div>
+        </div>
+        <div class="gal-item" onclick="openLightbox(2)">
+          <img src="room-standard.jpg" alt="Standard Room">
+          <div class="gal-hover"><i class="fas fa-search-plus"></i><span>Standard Room</span></div>
+        </div>
+      </div>
+      <div class="gal-col">
+        <div class="gal-item" onclick="openLightbox(3)">
+          <img src="outdoor.jpg" alt="Garden outdoor night view">
+          <div class="gal-hover"><i class="fas fa-search-plus"></i><span>Garden & Outdoor</span></div>
+        </div>
+        <div class="gal-item" onclick="openLightbox(4)">
+          <img src="recreation.jpg" alt="Recreation lounge foosball">
+          <div class="gal-hover"><i class="fas fa-search-plus"></i><span>Recreation Lounge</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+      <button class="lb-close" id="lbClose">&times;</button>
+      <button class="lb-prev" id="lbPrev">&#8249;</button>
+      <div class="lb-img-wrap">
+        <img src="" alt="" id="lbImg">
+        <p id="lbCaption" class="lb-caption"></p>
+      </div>
+      <button class="lb-next" id="lbNext">&#8250;</button>
+    </div>
+  </section>
+
+  <!-- ══════════════ NEARBY ATTRACTIONS ══════════════ -->
+  <section class="nearby section-pad">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <p class="eyebrow">✦ Explore Guwahati</p>
+        <h2 class="section-title">Nearby Attractions</h2>
+        <p class="section-desc">The Urban Escape is perfectly placed to explore the best that Guwahati has to offer</p>
+      </div>
+
+      <div class="nearby-grid">
+        <div class="nearby-card" data-aos="fade-up" data-aos-delay="50">
+          <div class="nearby-emoji">🛕</div>
+          <h4>Kamakhya Temple</h4>
+          <p>One of India's most revered shrines, perched atop the sacred Nilachal Hill</p>
+          <span class="distance-tag"><i class="fas fa-map-marker-alt"></i> ~8 km away</span>
+        </div>
+        <div class="nearby-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="nearby-emoji">🏝️</div>
+          <h4>Umananda Island</h4>
+          <p>World's smallest inhabited river island, on the mighty Brahmaputra River</p>
+          <span class="distance-tag"><i class="fas fa-map-marker-alt"></i> ~10 km away</span>
+        </div>
+        <div class="nearby-card" data-aos="fade-up" data-aos-delay="150">
+          <div class="nearby-emoji">🦏</div>
+          <h4>Assam State Zoo</h4>
+          <p>Home to the iconic one-horned rhinoceros and Assam's extraordinary wildlife</p>
+          <span class="distance-tag"><i class="fas fa-map-marker-alt"></i> ~9 km away</span>
+        </div>
+        <div class="nearby-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="nearby-emoji">🎭</div>
+          <h4>Sankardev Kalakshetra</h4>
+          <p>A grand cultural institution celebrating Assamese art, craft and heritage</p>
+          <span class="distance-tag"><i class="fas fa-map-marker-alt"></i> ~11 km away</span>
+        </div>
+        <div class="nearby-card" data-aos="fade-up" data-aos-delay="250">
+          <div class="nearby-emoji">✈️</div>
+          <h4>Guwahati Airport</h4>
+          <p>Lokpriya Gopinath Bordoloi International — conveniently connected</p>
+          <span class="distance-tag"><i class="fas fa-map-marker-alt"></i> ~22 km away</span>
+        </div>
+        <div class="nearby-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="nearby-emoji">🏥</div>
+          <h4>Apollo Excel Care</h4>
+          <p>Premium multi-specialty hospital located just steps from our property</p>
+          <span class="distance-tag"><i class="fas fa-map-marker-alt"></i> 1 min walk</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ TESTIMONIALS ══════════════ -->
+  <section class="testimonials section-pad bg-dark-section">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <p class="eyebrow light">✦ Guest Reviews</p>
+        <h2 class="section-title light">What Our Guests Say</h2>
+        <div class="rating-summary">
+          <div class="overall-score">8.0</div>
+          <div class="overall-info">
+            <span class="overall-label">Very Good</span>
+            <div class="stars-display">★★★★☆</div>
+            <span class="overall-sub">Based on multiple platforms</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="swiper testimonial-swiper" data-aos="fade-up" data-aos-delay="150">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <div class="test-card">
+              <div class="test-quote-icon"><i class="fas fa-quote-left"></i></div>
+              <div class="test-stars">★★★★★</div>
+              <p class="test-text">"Absolutely loved staying at The Urban Escape! The room was spotless, the AC worked perfectly, and the garden area in the evening is simply magical. Felt like a true home away from home."</p>
+              <div class="test-author">
+                <div class="test-avatar">R</div>
+                <div class="test-info">
+                  <strong>Rahul Sharma</strong>
+                  <span>Booking.com · August 2024</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="test-card">
+              <div class="test-quote-icon"><i class="fas fa-quote-left"></i></div>
+              <div class="test-stars">★★★★★</div>
+              <p class="test-text">"The Premium Suite was worth every rupee. The warm lighting and wooden decor create such a cozy, romantic atmosphere. The hosts were incredibly warm and helpful throughout!"</p>
+              <div class="test-author">
+                <div class="test-avatar">P</div>
+                <div class="test-info">
+                  <strong>Priya Borthakur</strong>
+                  <span>MakeMyTrip · July 2024</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="test-card">
+              <div class="test-quote-icon"><i class="fas fa-quote-left"></i></div>
+              <div class="test-stars">★★★★☆</div>
+              <p class="test-text">"Great location near Apollo Hospital. The room was very clean, WiFi was strong all the time, and free parking is a huge plus. The foosball table in the lounge was a delightful surprise for the kids!"</p>
+              <div class="test-author">
+                <div class="test-avatar">A</div>
+                <div class="test-info">
+                  <strong>Arjun Gogoi</strong>
+                  <span>Google Reviews · September 2024</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="test-card">
+              <div class="test-quote-icon"><i class="fas fa-quote-left"></i></div>
+              <div class="test-stars">★★★★★</div>
+              <p class="test-text">"We were a family of 4 and the place comfortably accommodated all of us. The kitchen access was very convenient. The outdoor garden beautifully lit at night — perfect for evening conversations after a long day."</p>
+              <div class="test-author">
+                <div class="test-avatar">M</div>
+                <div class="test-info">
+                  <strong>Meghna Das</strong>
+                  <span>Airbnb · October 2024</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-pagination"></div>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-button-prev"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ CONTACT ══════════════ -->
+  <section id="contact" class="contact section-pad">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <p class="eyebrow">✦ Get In Touch</p>
+        <h2 class="section-title">Reserve Your Stay</h2>
+        <p class="section-desc">Fill in the form below or contact us directly — we'll confirm your booking within hours</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Form -->
+        <div class="contact-form-wrap" data-aos="fade-right" data-aos-duration="900">
+          <form id="contactForm" onsubmit="handleFormSubmit(event)">
+            <div class="form-row-2">
+              <div class="form-group">
+                <label>Full Name <span class="req">*</span></label>
+                <input type="text" placeholder="Your full name" required id="fname">
+              </div>
+              <div class="form-group">
+                <label>Phone Number <span class="req">*</span></label>
+                <input type="tel" placeholder="+91 XXXXX XXXXX" required id="fphone">
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Email Address <span class="req">*</span></label>
+              <input type="email" placeholder="your@email.com" required id="femail">
+            </div>
+            <div class="form-row-2">
+              <div class="form-group">
+                <label>Check-In Date</label>
+                <input type="text" id="fCheckin" placeholder="Select date" readonly>
+              </div>
+              <div class="form-group">
+                <label>Check-Out Date</label>
+                <input type="text" id="fCheckout" placeholder="Select date" readonly>
+              </div>
+            </div>
+            <div class="form-row-2">
+              <div class="form-group">
+                <label>Room Preference</label>
+                <select id="fRoom">
+                  <option value="">Any Room</option>
+                  <option>Standard Room</option>
+                  <option>Deluxe Room</option>
+                  <option>Premium Suite</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label>Number of Guests</label>
+                <select id="fGuests">
+                  <option>1 Guest</option>
+                  <option>2 Guests</option>
+                  <option>3 Guests</option>
+                  <option>4 Guests</option>
+                  <option>5+ Guests</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Special Requests / Message</label>
+              <textarea id="fMessage" placeholder="Tell us anything specific about your stay — early check-in, dietary needs, celebrations..." rows="4"></textarea>
+            </div>
+            <button type="submit" class="btn-submit" id="submitBtn">
+              <i class="fas fa-paper-plane"></i> Send Booking Enquiry
+            </button>
+          </form>
+          <div class="form-success" id="formSuccess">
+            <i class="fas fa-check-circle"></i>
+            <h3>Enquiry Sent!</h3>
+            <p>Thank you! We'll confirm your booking within a few hours.</p>
+          </div>
+        </div>
+
+        <!-- Info -->
+        <div class="contact-info-wrap" data-aos="fade-left" data-aos-delay="100" data-aos-duration="900">
+          <div class="info-card">
+            <div class="info-block">
+              <div class="info-icon-wrap"><i class="fas fa-map-marker-alt"></i></div>
+              <div class="info-text">
+                <h4>Our Address</h4>
+                <p>Debnagar Path, Tetelia<br>Near Apollo Excel Care Hospital<br>Guwahati, Assam — 781011</p>
+              </div>
+            </div>
+            <div class="info-block">
+              <div class="info-icon-wrap"><i class="fas fa-clock"></i></div>
+              <div class="info-text">
+                <h4>Check-In / Check-Out</h4>
+                <p>Check-In: <strong>1:00 PM</strong> onwards<br>Check-Out: by <strong>11:00 AM</strong></p>
+              </div>
+            </div>
+            <div class="info-block">
+              <div class="info-icon-wrap"><i class="fab fa-whatsapp"></i></div>
+              <div class="info-text">
+                <h4>WhatsApp / Call</h4>
+                <p><a href="tel:+91XXXXXXXXXX">+91 XXXXX XXXXX</a></p>
+              </div>
+            </div>
+            <div class="info-block">
+              <div class="info-icon-wrap"><i class="fas fa-envelope"></i></div>
+              <div class="info-text">
+                <h4>Email Us</h4>
+                <p><a href="mailto:stay@theurbanescapeguwahati.com">stay@theurbanescapeguwahati.com</a></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="map-frame">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3580.8!2d91.652!3d26.098!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x375a5a1ef099d0c7%3A0x5c3c7d5f5c5e5e5e!2sDebnagar%20Path%2C%20Tetelia%2C%20Guwahati%2C%20Assam!5e0!3m2!1sen!2sin!4v1"
+              width="100%" height="220" style="border:0; border-radius:12px;"
+              allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+
+          <div class="book-direct-cta">
+            <p class="book-direct-label">Book directly with us for best rates</p>
+            <div class="platform-badges">
+              <a href="https://www.booking.com" target="_blank" class="platform-badge">Booking.com</a>
+              <a href="https://www.makemytrip.com" target="_blank" class="platform-badge">MakeMyTrip</a>
+              <a href="https://www.airbnb.co.in" target="_blank" class="platform-badge">Airbnb</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ FOOTER ══════════════ -->
+  <footer class="footer">
+    <div class="footer-main">
+      <div class="container">
+        <div class="footer-grid">
+
+          <div class="footer-brand-col">
+            <a href="#home" class="logo footer-logo">
+              <span class="logo-diamond">✦</span>
+              <div class="logo-text">
+                <span class="logo-name">The Urban Escape</span>
+                <span class="logo-sub">Guwahati, Assam</span>
+              </div>
+            </a>
+            <p class="footer-desc">Where Assamese warmth meets modern luxury. A peaceful boutique retreat in the heart of Guwahati designed for travellers who value comfort, privacy and authenticity.</p>
+            <div class="footer-socials">
+              <a href="#" aria-label="Instagram" class="social-btn"><i class="fab fa-instagram"></i></a>
+              <a href="#" aria-label="Facebook" class="social-btn"><i class="fab fa-facebook-f"></i></a>
+              <a href="https://wa.me/91XXXXXXXXXX" aria-label="WhatsApp" class="social-btn wa-btn"><i class="fab fa-whatsapp"></i></a>
+            </div>
+          </div>
+
+          <div class="footer-links-col">
+            <h5 class="footer-heading">Quick Links</h5>
+            <ul class="footer-list">
+              <li><a href="#home">Home</a></li>
+              <li><a href="#rooms">Rooms & Suites</a></li>
+              <li><a href="#amenities">Amenities</a></li>
+              <li><a href="#gallery">Gallery</a></li>
+              <li><a href="#about">About Us</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-links-col">
+            <h5 class="footer-heading">Accommodation</h5>
+            <ul class="footer-list">
+              <li><a href="#rooms">Standard Room</a></li>
+              <li><a href="#rooms">Deluxe Room</a></li>
+              <li><a href="#rooms">Premium Suite</a></li>
+            </ul>
+            <h5 class="footer-heading" style="margin-top:1.5rem">Book Online</h5>
+            <ul class="footer-list">
+              <li><a href="https://booking.com" target="_blank">Booking.com</a></li>
+              <li><a href="https://makemytrip.com" target="_blank">MakeMyTrip</a></li>
+              <li><a href="https://airbnb.co.in" target="_blank">Airbnb</a></li>
+              <li><a href="https://goibibo.com" target="_blank">Goibibo</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-contact-col">
+            <h5 class="footer-heading">Contact Info</h5>
+            <div class="footer-contact-list">
+              <p><i class="fas fa-map-marker-alt"></i> Debnagar Path, Tetelia,<br>&nbsp;&nbsp;&nbsp;Near Apollo Excel Care, Guwahati — 781011</p>
+              <p><i class="fas fa-clock"></i> Check-In: 1PM | Check-Out: 11AM</p>
+              <p><i class="fab fa-whatsapp"></i> <a href="tel:+91XXXXXXXXXX">+91 XXXXX XXXXX</a></p>
+              <p><i class="fas fa-envelope"></i> <a href="mailto:stay@theurbanescapeguwahati.com">stay@theurbanescapeguwahati.com</a></p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2024 The Urban Escape, Guwahati. All rights reserved.</p>
+        <p>Crafted with <span class="heart">♥</span> in Assam, India</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/91XXXXXXXXXX?text=Hello!%20I'd%20like%20to%20book%20a%20stay%20at%20The%20Urban%20Escape%20Guwahati."
+     class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+    <span class="wa-tooltip">Chat with us!</span>
+  </a>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+  <script src="script.js"></script>
+</body>
+</html>
